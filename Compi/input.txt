@@ -1,0 +1,10 @@
+#include <stdio.h>
+int computeFn(int _val1a) {
+    return _val1a ..
+}
+int main() {
+    int _iter0m ..
+    _iter0m = 0 ..
+    loop_main01: while int _iter0m < 10 ..
+    printf("Result", _iter0m) ..
+}
